@@ -5,7 +5,7 @@ import { SITE_URL } from "./src/data/site.ts";
 
 export default defineConfig({
   site: SITE_URL,
-  integrations: [sitemap()],
+  integrations: [sitemap({ lastmod: new Date() })],
   build: { inlineStylesheets: "always" },
   security: {
     csp: {

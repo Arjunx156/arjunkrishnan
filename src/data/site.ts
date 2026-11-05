@@ -6,7 +6,7 @@ export const site = {
   shortName: "Arjun Krishnan",
   title: "Arjun Krishnan Suresh, AI engineer and researcher",
   description:
-    "Arjun Krishnan Suresh builds AI systems that answer to numbers: multilingual voice agents, hybrid retrieval, deep-learning research and applied cryptography.",
+    "Arjun Krishnan Suresh is an AI engineer and B.Tech student at Amrita Vishwa Vidyapeetham, working on multilingual voice agents, hybrid RAG and deep learning.",
   email: "4rjunkrishnan@gmail.com",
   city: "Faridabad, IN",
   timeZone: "Asia/Kolkata",
@@ -14,5 +14,6 @@ export const site = {
   links: {
     github: "https://github.com/Arjunx156",
     linkedin: "https://www.linkedin.com/in/arjunkrishnansuresh/",
+    fide: "https://ratings.fide.com/profile/25701479",
   },
 } as const;
