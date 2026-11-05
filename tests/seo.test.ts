@@ -20,6 +20,12 @@ describe("search metadata", () => {
     expect(person.sameAs).toEqual([site.links.github, site.links.linkedin, site.links.fide]);
   });
 
+  test("profile dates are full datetimes, which Google requires", () => {
+    const datetime = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}/;
+    expect(profile.dateCreated).toMatch(datetime);
+    expect(profile.dateModified).toMatch(datetime);
+  });
+
   test("the site's publisher resolves to that person", () => {
     expect(website.publisher["@id"]).toBe(person["@id"]);
     expect(profile.isPartOf["@id"]).toBe(website["@id"]);

@@ -25,7 +25,7 @@ export function structuredData(modified: Date) {
         url: home,
         name: site.title,
         isPartOf: { "@id": websiteId },
-        dateCreated: "2026-07-03",
+        dateCreated: "2026-07-03T19:09:00+05:30",
         dateModified: modified.toISOString(),
         mainEntity: {
           "@type": "Person",
