@@ -75,7 +75,7 @@ export const chapters: Chapter[] = [
           "Upstash Redis",
         ],
         links: [
-          { label: "Live demo", href: "https://frontend-roan-three-65.vercel.app" },
+          { label: "Live demo", href: "https://www.voicecareai.dev" },
           { label: "Source", href: "https://github.com/Arjunx156/VoiceCare-AI" },
         ],
         figure: "voice",
@@ -110,7 +110,7 @@ export const chapters: Chapter[] = [
   {
     id: "research",
     title: "Research",
-    note: "Two co-authored papers, with the failures written down too.",
+    note: "Three co-authored papers, one accepted at SAIQ 2026, with the failures written down too.",
     scene: "terrain",
     sceneNote: "Behind this: a loss landscape, and one path down into its deepest basin.",
     projects: [
@@ -204,6 +204,18 @@ export const chapters: Chapter[] = [
 ];
 
 export const notes: Note[] = [
+  {
+    title: "Quantum vote-swing model, SAIQ 2026",
+    year: "2026",
+    line: "A quantum GAN and a Born machine against classical GANs on 534 Lok Sabha constituencies. On the held-out 2019 to 2024 swing, 24 quantum parameters came close to a 44-parameter Gaussian.",
+    links: [],
+  },
+  {
+    title: "Rescue Grid",
+    year: "2026",
+    line: "Reads flood SOS messages in five languages, merges duplicates and routes boats. On a Chennai 2015 replay it rescued 1,763 people against 660 for first come, first served.",
+    links: [{ label: "Source", href: "https://github.com/Arjunx156/rescue-grid" }],
+  },
   {
     title: "Natural language to app schema compiler",
     year: "2026",
